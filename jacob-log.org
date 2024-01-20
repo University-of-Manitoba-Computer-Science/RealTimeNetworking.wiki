@@ -9,3 +9,5 @@ Tried to build blinky.c. Ran into missing header file after fixing some weird sy
 I caved and tried VSCode with the provided configurations. Debugging works fine now. I adapted the VSCode debugger configuration into a =.gdbinit= file to allow me to use my preferred toolchain (GNU Emacs and command line). I also wired up the breadboard with the WiFi and CAN chips.
 
 I played around with the debugger and sending messages. My =.gdbinit= configuration seems to receive every message twice and I cannot figure out why it's doing that, but it still works well enough for my needs so I won't focus on fixing that. I looked into making a =printf= function as a bit of a warm-up for getting used to the code again, but ultimately decided it was more trouble than it was worth. The debug message printing options we have are good enough.
+
+I also gave the CAN section of the data sheet a read. Did not implement anything with it yet.
