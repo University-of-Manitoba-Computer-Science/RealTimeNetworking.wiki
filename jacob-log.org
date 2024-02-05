@@ -17,3 +17,7 @@ I also gave the CAN section of the data sheet a read. Did not implement anything
 I started implementing the initialization for CAN with a more thorough read through the data sheet. I noticed that there is a loopback mode, which I will try using first to test that the CAN driver is working at all before moving on to sending the messages over the wires and reading with the logic analyzer. I want to try sending a basic message later this week.
 
 Refactored the codebase to make the program easier to follow. Redesigned the Makefile to better handle new files.
+
+** Week 4
+
+I found [[https://github.com/majbthrd/SAMC21demoCAN][this]] repository which implements CAN on a similar-but-different chip. While reading the initialization code that they wrote along with the data sheet, I realized that I needed to set up the message RAM to receive messages so I did so with the largest sizes possible (for now, it can be decreased later). I also set up the ports properly for transmitting and receiving with CAN.
