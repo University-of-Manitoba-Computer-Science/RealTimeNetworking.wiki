@@ -21,3 +21,7 @@ Refactored the codebase to make the program easier to follow. Redesigned the Mak
 ** Week 4
 
 I found [[https://github.com/majbthrd/SAMC21demoCAN][this]] repository which implements CAN on a similar-but-different chip. While reading the initialization code that they wrote along with the data sheet, I realized that I needed to set up the message RAM to receive messages so I did so with the largest sizes possible (for now, it can be decreased later). I also set up the ports properly for transmitting and receiving with CAN.
+
+** Week 5
+
+I did not get as much done as I wanted this week as I got caught up in trying to finish work for other classes. I did review the data sheet again to keep things in my head. I expect to be able to make much more progress during reading week. 
