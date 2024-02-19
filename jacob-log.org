@@ -25,3 +25,7 @@ I found [[https://github.com/majbthrd/SAMC21demoCAN][this]] repository which imp
 ** Week 5
 
 I did not get as much done as I wanted this week as I got caught up in trying to finish work for other classes. I did review the data sheet again to keep things in my head. I expect to be able to make much more progress during reading week. 
+
+** Week 6
+
+I had to reimplement the message RAM, turns out I misunderstood how the initialization works. For instance, I did not realize that an array needs to be explicitly allocated for it. While doing so, I made constants for the sizes and offsets to make it easier to send. I am now starting the TX implementation.
