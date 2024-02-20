@@ -35,3 +35,5 @@ Getting a signal to send was relatively easy once the message RAM was finished b
 It looks like the logic analyzer can only handle a CAN bitrate up to 1 MHz and it seems as though the default bitrate for the chip to send CAN is about 2MHz. Looking into setting the bitrate now.
 
 I was wrong about both. The bitrate of CAN TX is 8 MHz it seems and although the dropdown only goes up to 1 MHz, you can type in the field to set it to anything in WaveForms. I fixed the data length code to make it always send the correct number of bytes. Error checking is probably a good future feature to implement though.
+
+Running into a weird problem, where the messages send as expected after running =make install=, but if I reboot the board, it repeatedly sends messages as though the queued messages are never dequeued.
