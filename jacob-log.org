@@ -31,3 +31,5 @@ I did not get as much done as I wanted this week as I got caught up in trying to
 I had to reimplement the message RAM, turns out I misunderstood how the initialization works. For instance, I did not realize that an array needs to be explicitly allocated for it. While doing so, I made constants for the sizes and offsets to make it easier to send. I am now starting the TX implementation.
 
 Getting a signal to send was relatively easy once the message RAM was finished being configured. I think the offset into the TX buffer still needs to be set properly, but it is incredibly satisfying to see a waveform appear at all. Next step is ensuring that my transmission is a valid CAN signal and then reading.
+
+It looks like the logic analyzer can only handle a CAN bitrate up to 1 MHz and it seems as though the default bitrate for the chip to send CAN is about 2MHz. Looking into setting the bitrate now.
