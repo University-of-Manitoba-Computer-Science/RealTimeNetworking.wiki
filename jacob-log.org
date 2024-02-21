@@ -41,3 +41,5 @@ Running into a weird problem, where the messages send as expected after running 
 ** Week 7
 
 Another issue I'm trying to figure out is how to get the differential CANH and CANL lines. It seems like only CANL is outputted by the chip. It seems like the CAN FD 3 Click takes only UART input. Is there a way to get it to handle my CAN output?
+
+I set up the generic clock controller to run the CAN controller with 1 MHz output. The CAN module seems to use a /16 prescaler, so it needs to be clocked with a 16 MHz oscillator to get 1 MHz output.
