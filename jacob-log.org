@@ -43,3 +43,5 @@ Running into a weird problem, where the messages send as expected after running 
 Another issue I'm trying to figure out is how to get the differential CANH and CANL lines. It seems like only CANL is outputted by the chip. It seems like the CAN FD 3 Click takes only UART input. Is there a way to get it to handle my CAN output?
 
 I set up the generic clock controller to run the CAN controller with 1 MHz output. The CAN module seems to use a /16 prescaler, so it needs to be clocked with a 16 MHz oscillator to get 1 MHz output.
+
+I modified the code to use the FIFO instead of dedicated buffers. This was also helpful for narrowing down the problem regarding the repeated messages after reboot. This error also occurs if I disable loopback mode. What seems to happen is that the message is never registered as sent. Switching to the FIFO showed me that the GET pointer is never updated when this bug occurs and so it repeatedly tries (and succeeds) to send the first message, but the chip does not register the sent message as sent and so tries to send it again without ever moving onto the next one.
