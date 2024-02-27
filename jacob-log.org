@@ -46,6 +46,4 @@ I set up the generic clock controller to run the CAN controller with 1 MHz outpu
 
 I modified the code to use the FIFO instead of dedicated buffers. This was also helpful for narrowing down the problem regarding the repeated messages after reboot. This error also occurs if I disable loopback mode. What seems to happen is that the message is never registered as sent. Switching to the FIFO showed me that the GET pointer is never updated when this bug occurs and so it repeatedly tries (and succeeds) to send the first message, but the chip does not register the sent message as sent and so tries to send it again without ever moving onto the next one.
 
-*** More experimentation with the repeated messages bug
-
-This is a very strange bug. It seems to be related to receiving messages. I found that if with loopback mode disabled, I get an endless stream of messages until I unplug the RX line. Then the messages stop and no messages seem to be sent at all until the board is rebooted.
+I got the click board to output data. I found that it requires a 5V power supply and the CS line needs to be pulled low. I'm still not getting any CANH output, but the CANL pin works now.
