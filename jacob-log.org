@@ -53,3 +53,7 @@ I got the click board to output data. I found that it requires a 5V power supply
 I'm starting to read up on receiving. I should have a basic implementation done by the end of the weekend. I spent a lot of time this week trying to debug my CANH pin. It seems like the pin is stuck pulled high. If I probe the CANH hole on the board or the CANH pin that leaves the transceiver, I always get a high signal. I suspect that the pin in being shorted to power at some point. 
 
 I started implementing receive. It still needs testing and retrieval of the data length code before I actually start getting the data from the message.
+
+** Week 9
+
+My receive implementation now has data length code parsing and copies the correct number of bytes into the buffer of the calling function. It still only works over loopback, I suspect that this is related to powering the CAN module.
