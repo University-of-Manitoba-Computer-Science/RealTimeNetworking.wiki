@@ -57,3 +57,7 @@ I started implementing receive. It still needs testing and retrieval of the data
 ** Week 9
 
 My receive implementation now has data length code parsing and copies the correct number of bytes into the buffer of the calling function. It still only works over loopback, I suspect that this is related to powering the CAN module.
+
+** Week 10
+
+I reworked my code to work with the base board. It seems to work alright, but I'm still running into issues with the CANH line, so I don't think it's a hardware issue. I plan on trying to communicate between two microcontrollers soon using UART. One interesting thing that I found was that the issue I had earlier where messages get sent repeatedly only happens when the CAN controller is connected.
