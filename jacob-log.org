@@ -61,3 +61,7 @@ My receive implementation now has data length code parsing and copies the correc
 ** Week 10
 
 I reworked my code to work with the base board. It seems to work alright, but I'm still running into issues with the CANH line, so I don't think it's a hardware issue. I plan on trying to communicate between two microcontrollers soon using UART. One interesting thing that I found was that the issue I had earlier where messages get sent repeatedly only happens when the CAN controller is connected.
+
+** Week 11
+
+It works! I picked up the second base board from Andrew today and hooked both boards up to each other, using a power strip on a breadboard as a CAN bus and was able to pick up the same signal from both the board sending the message and the one receiving the message. I still haven't figured out what's going on with the repeated messages, but by activating the battery before disconnecting from power, I could ensure that the board would not reboot after installation. Furthermore, I kept loopback mode on to ensure that those repeated messages did not occur as well. My receiver was programmed to not send anything to ensure that loopback mode did not create interference and similarly, my sender was programmed to not receive anything. I was able to see the signals being sent and received through the extra RX and TX pins on the CAN FD 3 Clicks with the logic analyzer.
